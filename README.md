@@ -5,9 +5,9 @@ En esta colección de scripts hay algunos programas y wrappers simples que permi
 
 ---
 ## Estado del proyecto
-- Los scripts existentes funcionan y actualmente estan siendo usados.
+- Los scripts existentes funcionan y actualmente están siendo usados.
 - Muchos scripts se pueden mejorar en detalles menores.
-- A medida que se necesiten nuevos se iran añadiendo y mejorando.
+- A medida que se necesiten nuevos se irán añadiendo y mejorando.
 
 ### Ficheros
 - Scripts*: colores, error, fecha, nada, sis, yo
@@ -48,7 +48,7 @@ Solo se han de descargar los scripts deseados, darles los permisos correctos y e
 
     ./colores
 ```
-- Muestra todos los colores y una pequña ayuda para su uso
+- Muestra todos los colores y una pequeña ayuda para su uso
 - Con una 'c' como argumento muestra todas las combinaciones posibles.
 ### error
 ```bash
@@ -70,7 +70,7 @@ Solo se han de descargar los scripts deseados, darles los permisos correctos y e
     ./nada
 ```
 - No hace nada
-- Útil para añadir en algúna condición o bucle mientras se desarrolla
+- Útil para añadir en alguna condición o bucle mientras se desarrolla
 ### sis
 ```bash
 
